@@ -1,0 +1,22 @@
+Rush Hour — carriage asset credits
+
+Sliding door leaf geometry
+Metro Middle Car by vinish.dev
+https://vinish.dev/free-3d-models/subway-trains
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+The two sliding door leaves were extracted from the source GLB, resized,
+reoriented, fitted into new door bays, given new materials and exported to FBX.
+
+Floor surface
+Rubber Tiles by Amal Kumar, Poly Haven
+https://polyhaven.com/a/rubber_tiles
+CC0 1.0 Universal — https://creativecommons.org/publicdomain/zero/1.0/
+The scanned colour, normal and roughness maps were resized. The floor colour
+was graded and flecks were added for the game. Roughness was converted to gloss.
+
+Brushed steel surface
+Brushed Metal Texture by Photos Public Domain
+https://www.photos-public-domain.com/2011/01/01/brushed-metal-texture/
+Released into the public domain by the source. The photographed grain was
+straightened and tiled. Normal and smoothness maps were derived for this game.
