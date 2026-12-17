@@ -20,9 +20,9 @@ RenderSettings:
   m_FogDensity: 0.01
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
-  m_AmbientSkyColor: {r: 0.654902, g: 0.7058824, b: 0.7254902, a: 1}
-  m_AmbientEquatorColor: {r: 0.47058824, g: 0.5176471, b: 0.5372549, a: 1}
-  m_AmbientGroundColor: {r: 0.2784314, g: 0.30588236, b: 0.32156864, a: 1}
+  m_AmbientSkyColor: {r: 0.6313726, g: 0.69411767, b: 0.73333335, a: 1}
+  m_AmbientEquatorColor: {r: 0.44313726, g: 0.49411765, b: 0.5254902, a: 1}
+  m_AmbientGroundColor: {r: 0.25490198, g: 0.2509804, b: 0.24705882, a: 1}
   m_AmbientIntensity: 1
   m_AmbientMode: 1
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
@@ -223,7 +223,7 @@ Camera:
     height: 1
   near clip plane: 0.045
   far clip plane: 28
-  field of view: 40.3
+  field of view: 46
   orthographic: 0
   orthographic size: 5
   m_Depth: 0
@@ -256,6 +256,44 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &950134123
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 950134124}
+  m_Layer: 0
+  m_Name: Carriage suspension
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &950134124
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 950134123}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1891113023}
+  - {fileID: 1998439585}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &1891113023 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7382755507553801525, guid: 15d842346553b3b4e8f28ad83ad45b89, type: 3}
+  m_PrefabInstance: {fileID: 9113091464759692422}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1998439582
 GameObject:
   m_ObjectHideFlags: 0
@@ -286,6 +324,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 919d558055fbf704b98f4dd1fcb9cad1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RushHourGame
+  carriageSuspension: {fileID: 950134124}
+  levelDuration: 65
+  musicVolume: 0.74
+  counterVolume: 0.65
+  fallVolume: 0.42
+  trayWarningVolume: 0.5
+  arrivalVolume: 0.85
+  cakeDamagePerHit: 10
 --- !u!4 &1998439585
 Transform:
   m_ObjectHideFlags: 0
@@ -299,7 +345,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 950134124}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1998439586
 MonoBehaviour:
@@ -313,13 +359,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 41407ec1bdd44f149a61506254f3af36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RushHourPiezo
+  defaultPort: COM4
+  cakeTriggerMg: 3584
+  trayAxisRotation: 0
 --- !u!1001 &9113091464759692422
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 950134124}
     m_Modifications:
     - target: {fileID: 778707335924802228, guid: 15d842346553b3b4e8f28ad83ad45b89, type: 3}
       propertyPath: m_Name
@@ -386,6 +435,5 @@ PrefabInstance:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 1998439585}
   - {fileID: 354872059}
-  - {fileID: 9113091464759692422}
+  - {fileID: 950134124}
